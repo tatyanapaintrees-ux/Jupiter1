@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+body {
+    font-family: 'Exo 2', sans-serif;
+    color: #ffffff;
+    background-image: linear-gradient(rgba(0, 0, 0, 1), rgba(0, 0, 0, 0)), url('https://images.squarespace-cdn.com/content/v1/5ede51067536f464a01c5471/d689ab40-612e-46fb-a248-4641d114c1a1/iStock-14475478750000.jpg?format=2500w');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-color: #000000;
+}
+header {
+    background-color: #000000;
+    height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #ffffff;
+}
+.logo {
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 20px;
+    color: #ffffff;
+}
+.menu {
+    width: 40%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.menu a {
+    color: #ffffff;
+}
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 60px 10%;
+}
+.hero h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 36px;
+    color: #e86e3e; 
+    margin-bottom: 20px;
+}
+.hero p {
+    color: #cfc3b8;
+    max-width: 70%;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+    padding-bottom: 40px;
+}
+.card {
+    background-color: #000000;
+    width: 28%;
+    padding: 15px;
+    border: 1px solid #cfc3b8;
+}
+.card h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 18px;
+    color: #e86e3e;
+    margin-bottom: 15px;
+}
+.card img {
+    width: 100%; 
+    height: 150px; 
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 1px solid #ffffff;
+}
+.card p, .card ul {
+    color: #cfc3b8;
+    font-size: 14px;
+    line-height: 1.5;
+}
+.card ul {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+.info {
+    background-color: #000000;
+    width: 60%;
+    margin: 0 auto 40px auto;
+    padding: 20px;
+    border: 1px solid #cfc3b8;
+}
+.info h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 22px;
+    color: #e86e3e;
+    margin-bottom: 15px;
+}
+.info p {
+    color: #cfc3b8;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000000;
+    padding: 10px 20px;
+    border-top: 2px solid #ffffff;
+}
+.footer-text {
+    color: #cfc3b8;
+    font-size: 14px;
+}
+.footer-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e86e3e;
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 5px 10px;
+    margin: 10px;
+    width: 20%; 
+    height: 50px; 
+    font-family: 'Orbitron', sans-serif;
+}
+
+@media (max-width: 768px) {
+    header, footer {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+    }
+    .logo, .menu {
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+    .hero p, .info, .card {
+        width: 90%;
+        max-width: 100%;
+    }
+    .hero h1 {
+        font-size: 24px;
+    }
+    .footer-button {
+        width: 80%;
+    }
+}
